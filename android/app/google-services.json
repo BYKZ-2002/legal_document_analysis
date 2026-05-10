@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "650828329459",
+    "project_id": "legal-document-analysis",
+    "storage_bucket": "legal-document-analysis.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:650828329459:android:7ec218facf3c96591e2286",
+        "android_client_info": {
+          "package_name": "com.example.legal_document_analysis"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoPsBts2GYt_XgiBHtb9GKJAaVdXsulNs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
